@@ -53,7 +53,7 @@ global:
     metricsPort: 9001
     cleanupMetricsPort: 9002
   mongodbStore:
-    enabled: false
+    enabled: true
 
 platformConnector:
   image:
